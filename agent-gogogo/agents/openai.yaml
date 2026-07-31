@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent gogogo"
+  short_description: "AI 的嘴，骗人的鬼。七条从生产血泪里长出来的纪律，让 AI 有证据地交付"
+  default_prompt: "Apply the agent-gogogo work discipline: compare paths before starting, change direction when stuck, require evidence before claiming completion, and leave handoff facts."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文写作：恢复作者判断"
+  short_description: "稿子一眼 AI 写的？删废话，让'你'的声音从模板里爬出来"
+  default_prompt: "Apply ai-zh-writing: cut anything that doesn't affect meaning, review high-risk AI phrases for whether they refer to something concrete, and make the author's voice and judgment visible in this Chinese text."

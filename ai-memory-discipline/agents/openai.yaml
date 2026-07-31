@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 记忆治理"
+  short_description: "AI 的记忆是金库还是垃圾场？记它该记的，忘它该忘的"
+  default_prompt: "Apply ai-memory-discipline: decide what deserves long-term memory, store by importance tier, and recall cheapest-first (literal search before semantic, rerank last)."

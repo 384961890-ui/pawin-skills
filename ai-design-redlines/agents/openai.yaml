@@ -1,0 +1,4 @@
+interface:
+  display_name: "设计判断系统"
+  short_description: "页面又长成 AI 模板脸？四条检查，让每个选择都有理由"
+  default_prompt: "Apply ai-design-redlines: define aesthetic direction before code, review every default choice for a concrete reason, keep one visual protagonist, match complexity to the goal, and verify on the real delivery surface."
