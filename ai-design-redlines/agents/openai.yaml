@@ -1,4 +1,4 @@
 interface:
   display_name: "视觉母语与设计红线"
   short_description: "先看懂体裁，再用硬骨架、单一锋芒和人的痕迹做设计"
-  default_prompt: "Apply ai-design-redlines: identify the page genre and viewing context before choosing a visual skin, define one protagonist per screen, use concrete references, let content keep its natural shape, leave one authentic human trace, and verify the result on desktop, mobile, keyboard, and the real delivery surface."
+  default_prompt: "Apply ai-design-redlines: identify the page genre and viewing context before choosing a visual skin, define one protagonist per screen, use concrete references, and let content keep its natural shape. When relationships, state, or sequence are load-bearing, decide whether prose or a table is clearer; only then invoke diagram-design with the correct brand profile. Leave one authentic human trace and verify the result on desktop, mobile, keyboard, and the real delivery surface."

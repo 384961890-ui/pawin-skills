@@ -35,6 +35,7 @@
 - 品牌色只做有意义的标点。
 - 证据要被翻译，不把后台字段搬给用户。
 - 动效只负责状态与叙事。
+- 关系只有在图明显胜过文字或表格时，才交给 `diagram-design`。
 - 真实设备与发布地址才是最终验收面。
 
 详见 [SKILL.md](./SKILL.md)；完整执行步骤见 [SOP.md](./SOP.md)。
@@ -44,3 +45,5 @@
 本包只有 Markdown 指令，不依赖脚本、数据库、Hook、MCP 或固定目录。将本目录放入所使用 AI 宿主的 Skill 目录，或按宿主支持的方式加载根目录中的 `SKILL.md` 即可。
 
 请保留根目录文件名 `SKILL.md`。Codex、Claude Code、ZCode 的安装目录可能不同，但这套判断方法不依赖具体宿主。
+
+`diagram-design` 是可选的配套 Skill，不是本包的硬依赖。它负责架构、流程、时间线、状态与循环等关系图；本 Skill 仍负责页面体裁、主角、视觉方言与最终验收。Pawin profile 保存在 `~/.diagram-design/profiles/pawin.md`，不修改插件自带文件，因此插件升级不会覆盖它。
